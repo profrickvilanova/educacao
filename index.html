@@ -1,51 +1,34 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portal de divulgação de temas escolares, projetos e conteúdos para aprender.">
-  <title>Conecta Escola | Temas em destaque</title>
-  <link rel="stylesheet" href="assets/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Temas Escolares</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="topbar container" aria-label="Navegação principal">
-      <a class="brand" href="index.html"><span class="brand-mark">CE</span><span>Conecta<span class="brand-light">Escola</span></span></a>
-      <a class="nav-link" href="#temas">Explorar temas <span aria-hidden="true">↘</span></a>
-    </nav>
-    <section class="hero container">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> CONHECIMENTO EM MOVIMENTO</p>
-        <h1>Ideias que inspiram.<br><span>Conhecimento que transforma.</span></h1>
-        <p class="hero-description">Um espaço para descobrir assuntos, explorar conteúdos e ampliar horizontes. Escolha um tema e comece uma nova jornada de aprendizagem.</p>
-        <a class="primary-link" href="#temas">Conheça os temas <span>→</span></a>
-      </div>
-      <div class="hero-art">
-        <img src="assets/hero-learning.svg" alt="Ilustração de livros, lâmpada e materiais de estudo">
-        <div class="floating-note"><span>✦</span> Aprender é descobrir</div>
-      </div>
-    </section>
-  </header>
 
-  <main>
-    <section class="topics-section container" id="temas">
-      <div class="section-heading">
-        <div><p class="eyebrow">BIBLIOTECA DE CONTEÚDOS</p><h2>Explore nossos temas</h2></div>
-        <p class="section-intro">Selecione um dos assuntos abaixo para acessar sua página e conhecer mais.</p>
-      </div>
-      <div class="topic-grid" id="topicGrid" aria-live="polite"></div>
-    </section>
-    <section class="quote-band">
-      <div class="container quote-inner">
-        <span class="quote-symbol">“</span>
-        <p>Educação não transforma o mundo. Educação muda as pessoas. Pessoas transformam o mundo.</p>
-        <span class="quote-author">— Paulo Freire</span>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">CE</span><span>Conecta<span class="brand-light">Escola</span></span></a><p>Um portal de ideias, projetos e aprendizagem.</p><span>© <span id="year"></span> Conecta Escola</span></div>
-  </footer>
-  <script src="assets/script.js"></script>
+    <header class="cabecalho">
+        <div class="imagem-circular">
+            <!-- Substitua 'perfil.jpg' pelo nome da sua imagem ou URL -->
+            <img src="https://placeholder.com" alt="Imagem do Projeto Escolar" id="foto-perfil">
+        </div>
+        <h1 id="titulo-pagina">Repositório de Estudos e Temas Escolares</h1>
+        <p id="texto-divulgacao">
+            Bem-vindo! Clique nos botões abaixo para acessar as pastas no Google Drive com apostilas, slides, atividades e materiais de apoio organizados por disciplina.
+        </p>
+    </header>
+
+    <main class="container">
+        <div id="grade-botoes" class="grade-botoes">
+            <!-- Os 12 botões serão inseridos aqui automaticamente pelo JavaScript -->
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>Material de Apoio Escolar • Hospedado no GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
