@@ -1,5 +1,5 @@
 const topics = [
-{title:"Tecnologia e Inovação",desc:"Explore ferramentas digitais, novas ideias e soluções que estão transformando a sociedade.",icon:"💡",tint:"#eaf0ff"},
+{title:"REVIT ARQUITETURA",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"💡",tint:"#eaf0ff"},
 {title:"Ciências da Natureza",desc:"Descubra fenômenos naturais, vida, matéria, energia e o funcionamento do universo.",icon:"🔬",tint:"#e7f7f3"},
 {title:"Matemática no Cotidiano",desc:"Veja como números, formas, medidas e raciocínio lógico aparecem no dia a dia.",icon:"📐",tint:"#fff3df"},
 {title:"Linguagens e Comunicação",desc:"Conheça formas de expressão, leitura, escrita, arte e comunicação.",icon:"✍️",tint:"#fcecf1"},
