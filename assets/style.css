@@ -1,11 +1,518 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--navy:#172b4d;--blue:#3157d5;--teal:#20a89a;--ink:#1c2940;--muted:#66738a;--paper:#f6f8fc;--line:#e5eaf2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 48px));margin:auto}
-.site-header{background:radial-gradient(circle at 82% 35%,#e2ebff 0,transparent 27%),linear-gradient(120deg,#f5f8ff,#eef4ff);overflow:hidden}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(49,87,213,.1)}.brand{display:flex;align-items:center;gap:11px;font:800 19px Manrope,sans-serif;color:var(--navy);letter-spacing:-.7px}.brand-light{font-weight:500;color:#6b7890}.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--blue);color:#fff;font-size:13px;letter-spacing:0;box-shadow:0 7px 16px #3157d533}.nav-link{font-size:14px;font-weight:700;color:var(--navy)}.nav-link span{color:var(--blue);margin-left:7px}
-.hero{min-height:485px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding-top:30px;padding-bottom:45px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.7px;color:var(--blue);margin:0 0 17px}.eyebrow-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:8px}.hero h1{font:800 clamp(37px,5vw,58px)/1.13 Manrope,sans-serif;letter-spacing:-2.4px;color:var(--navy);margin:0}.hero h1 span{color:var(--blue)}.hero-description{max-width:510px;color:#62718a;font-size:16px;line-height:1.8;margin:23px 0 28px}.primary-link{display:inline-flex;align-items:center;gap:26px;padding:14px 19px;background:var(--blue);border-radius:9px;color:white;font-weight:700;font-size:13px;box-shadow:0 9px 20px #3157d533;transition:.2s}.primary-link:hover{transform:translateY(-2px);background:#2448c0}.primary-link span{font-size:19px}.hero-art{position:relative}.hero-art img{width:100%;max-height:370px;object-fit:contain}.floating-note{position:absolute;right:2%;bottom:10%;padding:12px 17px;border-radius:10px;background:#fff;box-shadow:0 10px 35px #243b641c;color:var(--navy);font-weight:700;font-size:12px}.floating-note span{color:#f3ad38;margin-right:7px}
-.topics-section{padding-top:76px;padding-bottom:88px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:30px}.section-heading .eyebrow{margin-bottom:9px}.section-heading h2{font:800 32px Manrope,sans-serif;letter-spacing:-1px;color:var(--navy);margin:0}.section-intro{max-width:360px;color:var(--muted);font-size:14px;line-height:1.7;margin:0 0 3px}.topic-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.topic-card{position:relative;display:flex;flex-direction:column;min-height:206px;padding:21px 19px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:.22s;overflow:hidden}.topic-card:hover{transform:translateY(-5px);border-color:#c7d3fa;box-shadow:0 14px 30px #253b6812}.topic-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.topic-icon{width:45px;height:45px;display:grid;place-items:center;border-radius:12px;background:var(--tint);font-size:22px}.topic-number{font:700 11px Manrope,sans-serif;color:#9aa6b8}.topic-card h3{font:700 16px Manrope,sans-serif;color:var(--navy);margin:0 0 8px}.topic-card p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 18px}.topic-action{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--blue)}.topic-action span:last-child{font-size:18px;transition:.2s}.topic-card:hover .topic-action span:last-child{transform:translateX(4px)}
-.quote-band{background:var(--navy);color:white}.quote-inner{min-height:150px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}.quote-symbol{font:700 68px Georgia;color:#7f9bff;line-height:.7}.quote-inner p{font:600 18px/1.5 Manrope,sans-serif;max-width:690px;margin:0}.quote-author{margin-left:auto;color:#aebcdb;font-size:12px}.site-footer{background:#101f39;color:#aab6ca}.footer-inner{min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:11px}.footer-brand{color:white;font-size:15px}.footer-brand .brand-mark{width:30px;height:30px;border-radius:9px;font-size:10px}.footer-inner p{margin:0}
-.page-header{background:linear-gradient(120deg,#f3f7ff,#eaf0ff);padding-bottom:42px}.page-main{padding:55px 0 85px}.back-link{display:inline-flex;gap:8px;color:var(--blue);font-size:13px;font-weight:700;margin:30px 0 25px}.page-kicker{font-size:11px;letter-spacing:1.6px;color:var(--blue);font-weight:700}.page-title{font:800 clamp(34px,5vw,48px) Manrope,sans-serif;letter-spacing:-1.7px;color:var(--navy);margin:12px 0}.page-lead{max-width:720px;color:#62718a;line-height:1.8;font-size:16px}.content-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:45px}.content-article h2{font:800 23px Manrope,sans-serif;color:var(--navy);margin:0 0 13px}.content-article p{color:#56657d;line-height:1.9;font-size:15px}.content-article ul{color:#56657d;line-height:2}.side-panel{background:#f4f7fc;border-radius:14px;padding:23px;height:max-content}.side-panel h3{font:700 15px Manrope;color:var(--navy);margin:0 0 12px}.side-panel p{font-size:13px;line-height:1.7;color:var(--muted)}.page-illustration{width:100%;max-height:230px;object-fit:contain;margin:5px 0 28px}.resource-list{display:grid;gap:10px;margin-top:24px}.resource{padding:13px 15px;border:1px solid var(--line);border-radius:9px;color:var(--blue);font-size:13px;font-weight:700;background:white}
-@media(max-width:850px){.hero{grid-template-columns:1fr  .8fr}.topic-grid{grid-template-columns:repeat(3,1fr)}.content-layout{grid-template-columns:1fr 240px;gap:25px}}
-@media(max-width:650px){.container{width:min(100% - 34px,520px)}.topbar{height:70px}.hero{grid-template-columns:1fr;padding-top:55px;gap:5px}.hero h1{font-size:40px}.hero-art{max-width:420px;margin:auto}.hero-art img{max-height:260px}.floating-note{bottom:7%}.topics-section{padding:55px 0}.section-heading{display:block}.section-intro{margin-top:13px}.section-heading h2{font-size:27px}.topic-grid{grid-template-columns:repeat(2,1fr);gap:11px}.topic-card{min-height:195px;padding:16px 14px}.topic-card h3{font-size:14px}.quote-inner{gap:12px}.quote-inner p{font-size:15px;flex:1}.quote-author{width:100%;text-align:right}.footer-inner{padding:20px 0;flex-wrap:wrap}.footer-inner p{order:3;width:100%}.content-layout{grid-template-columns:1fr}.side-panel{order:-1}.page-main{padding:35px 0 60px}}
-@media(max-width:380px){.topic-grid{grid-template-columns:1fr}.topic-card{min-height:160px}.topic-top{margin-bottom:12px}}
+/* ==========================================================================
+   1. FONTES (DM Sans & Manrope)
+   ========================================================================== */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  src: url('https://gstatic.com') format('truetype');
+}
+
+/* ==========================================================================
+   2. VARIÁVEIS E CONFIGURAÇÕES GLOBAIS
+   ========================================================================== */
+:root {
+  --navy: #172b4d;
+  --blue: #3157d5;
+  --teal: #20a89a;
+  --ink: #1c2940;
+  --muted: #66738a;
+  --paper: #f6f8fc;
+  --line: #e5eaf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin: auto;
+}
+
+/* ==========================================================================
+   3. CABEÇALHO E NAVEGAÇÃO (TOPBAR)
+   ========================================================================== */
+.site-header {
+  background: radial-gradient(circle at 82% 35%, #e2ebff 0, transparent 27%),
+              linear-gradient(120deg, #f5f8ff, #eef4ff);
+  overflow: hidden;
+}
+
+.topbar {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(49, 87, 213, 0.1);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font: 800 19px 'Manrope', sans-serif;
+  color: var(--navy);
+  letter-spacing: -0.7px;
+}
+
+.brand-light {
+  font-weight: 500;
+  color: #6b7890;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 0;
+  box-shadow: 0 7px 16px #3157d533;
+}
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.nav-link span {
+  color: var(--blue);
+  margin-left: 7px;
+}
+
+/* ==========================================================================
+   4. SEÇÃO HERO (DESTAQUE INICIAL)
+   ========================================================================== */
+.hero {
+  min-height: 485px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 30px;
+  padding-top: 30px;
+  padding-bottom: 45px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  color: var(--blue);
+  margin: 0 0 17px;
+}
+
+.eyebrow-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+  margin-right: 8px;
+}
+
+.hero h1 {
+  font: 800 clamp(37px, 5vw, 58px) / 1.13 'Manrope', sans-serif;
+  letter-spacing: -2.4px;
+  color: var(--navy);
+  margin: 0;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero-description {
+  max-width: 510px;
+  color: #62718a;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 23px 0 28px;
+}
+
+.primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 26px;
+  padding: 14px 19px;
+  background: var(--blue);
+  border-radius: 9px;
+  color: white;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 9px 20px #3157d533;
+  transition: 0.2s;
+}
+
+.primary-link:hover {
+  transform: translateY(-2px);
+  background: #2448c0;
+}
+
+.primary-link span {
+  font-size: 19px;
+}
+
+.hero-art {
+  position: relative;
+}
+
+.hero-art img {
+  width: 100%;
+  max-height: 370px;
+  object-fit: contain;
+}
+
+.floating-note {
+  position: absolute;
+  right: 2%;
+  bottom: 10%;
+  padding: 12px 17px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 35px #243b641c;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.floating-note span {
+  color: #f3ad38;
+  margin-right: 7px;
+}
+
+/* ==========================================================================
+   5. SEÇÃO DE TÓPICOS E CARDS
+   ========================================================================== */
+.topics-section {
+  padding-top: 76px;
+  padding-bottom: 88px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 9px;
+}
+
+.section-heading h2 {
+  font: 800 32px 'Manrope', sans-serif;
+  letter-spacing: -1px;
+  color: var(--navy);
+  margin: 0;
+}
+
+.section-intro {
+  max-width: 360px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 3px;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.topic-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 206px;
+  padding: 21px 19px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  transition: 0.22s;
+  overflow: hidden;
+}
+
+.topic-card:hover {
+  transform: translateY(-5px);
+  border-color: #c7d3fa;
+  box-shadow: 0 14px 30px #253b6812;
+}
+
+.topic-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.topic-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--tint);
+  font-size: 22px;
+}
+
+.topic-number {
+  font: 700 11px 'Manrope', sans-serif;
+  color: #9aa6b8;
+}
+
+.topic-card h3 {
+  font: 700 16px 'Manrope', sans-serif;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+
+.topic-card p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.topic-action {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.topic-action span:last-child {
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.topic-card:hover .topic-action span:last-child {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   6. FAIXA DE CITAÇÃO E RODAPÉ
+   ========================================================================== */
+.quote-band {
+  background: var(--navy);
+  color: white;
+}
+
+.quote-inner {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+.quote-symbol {
+  font: 700 68px Georgia, serif;
+  color: #7f9bff;
+  line-height: 0.7;
+}
+
+.quote-inner p {
+  font: 600 18px / 1.5 'Manrope', sans-serif;
+  max-width: 690px;
+  margin: 0;
+}
+
+.quote-author {
+  margin-left: auto;
+  color: #aebcdb;
+  font-size: 12px;
+}
+
+.site-footer {
+  background: #101f39;
+  color: #aab6ca;
+}
+
+.footer-inner {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  font-size: 11px;
+}
+
+.footer-brand {
+  color: white;
+  font-size: 15px;
+}
+
+.footer-brand .brand-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  font-size: 10px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   7. PÁGINAS INTERNAS (ARTIGOS E PAINEL LATERAL)
+   ========================================================================== */
+.page-header {
+  background: linear-gradient(120deg, #f3f7ff, #eaf0ff);
+  padding-bottom: 42px;
+}
+
+.page-main {
+  padding: 55px 0 85px;
+}
+
+.back-link {
+  display: inline-flex;
+  gap: 8px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  margin: 30px 0 25px;
+}
+
+.page-kicker {
+  font-size: 11px;
+  letter-spacing: 1.6px;
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.page-title {
+  font: 800 clamp(34px, 5vw, 48px) 'Manrope', sans-serif;
+  letter-spacing: -1.7px;
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.page-lead {
+  max-width: 720px;
+  color: #62718a;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.content-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 45px;
+}
+
+.content-article h2 {
+  font: 800 23px 'Manrope', sans-serif;
+  color: var(--navy);
+  margin: 0 0 13px;
+}
+
+.content-article p {
+  color: #56657d;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.content-article ul {
+  color: #56657d;
+  line-height: 2;
+}
+
+.side-panel {
+  background: #f4f7fc;
+  border-radius: 14px;
+  padding: 23px;
+  height: max-content;
+}
+
+.side-panel h3 {
+  font: 700 15px 'Manrope', sans-serif;
+  color: var(--navy);
+  margin: 0 0 12px;
+}
+
+.side-panel p {
