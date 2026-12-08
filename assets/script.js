@@ -1,7 +1,7 @@
 const topics = [
 {title:"REVIT ARQUITETURA",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"💡",tint:"#eaf0ff"},
-{title:"Ciências da Natureza",desc:"Descubra fenômenos naturais, vida, matéria, energia e o funcionamento do universo.",icon:"🔬",tint:"#e7f7f3"},
-{title:"Matemática no Cotidiano",desc:"Veja como números, formas, medidas e raciocínio lógico aparecem no dia a dia.",icon:"📐",tint:"#fff3df"},
+{title:"AUTOCAD",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"🔬",tint:"#e7f7f3"},
+{title:"LEITURA E INTERPRETAÇÃO DE PROJETOS",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"📐",tint:"#fff3df"},
 {title:"Linguagens e Comunicação",desc:"Conheça formas de expressão, leitura, escrita, arte e comunicação.",icon:"✍️",tint:"#fcecf1"},
 {title:"Meio Ambiente e Sustentabilidade",desc:"Reflita sobre recursos naturais, consumo consciente e preservação ambiental.",icon:"🌱",tint:"#e8f6e9"},
 {title:"História e Cultura",desc:"Viaje por diferentes épocas, sociedades, patrimônios e manifestações culturais.",icon:"🏛️",tint:"#f1edff"},
