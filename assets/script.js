@@ -1,8 +1,8 @@
 const topics = [
-{title:"REVIT ARQUITETURA",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",tint:"#eaf0ff"},
-{title:"AUTOCAD",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",tint:"#e7f7f3"},
-{title:"LEITURA E INTERPRETAÇÃO DE PROJETOS",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",tint:"#fff3df"},
-{title:"Linguagens e Comunicação",desc:"Conheça formas de expressão, leitura, escrita, arte e comunicação.",tint:"#fcecf1"},
+{title:"REVIT ARQUITETURA",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"💡",tint:"#eaf0ff"},
+{title:"AUTOCAD",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"🔬",tint:"#e7f7f3"},
+{title:"LEITURA E INTERPRETAÇÃO DE PROJETOS",desc:"Acesso ao conteúdo didático e dicas de boas práticas.",icon:"📐",tint:"#fff3df"},
+{title:"Linguagens e Comunicação",desc:"Conheça formas de expressão, leitura, escrita, arte e comunicação.",icon:"✍️",tint:"#fcecf1"},
 {title:"Meio Ambiente e Sustentabilidade",desc:"Reflita sobre recursos naturais, consumo consciente e preservação ambiental.",icon:"🌱",tint:"#e8f6e9"},
 {title:"História e Cultura",desc:"Viaje por diferentes épocas, sociedades, patrimônios e manifestações culturais.",icon:"🏛️",tint:"#f1edff"},
 {title:"Geografia e Sociedade",desc:"Entenda territórios, paisagens, população e relações entre pessoas e espaços.",icon:"🌎",tint:"#e8f4ff"},
